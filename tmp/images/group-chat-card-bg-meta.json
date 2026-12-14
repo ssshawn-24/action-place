@@ -1,0 +1,102 @@
+{
+  "source": {
+    "path": "/workspace/tmp/images/group-chat-hero-clean.png",
+    "width": 2560,
+    "height": 1339,
+    "sourceAspect": 1.9119,
+    "isStandard16x9": false,
+    "normalizeMode": "cover-crop",
+    "heroWidth": 1440,
+    "heroHeight": 810
+  },
+  "output": {
+    "path": "/workspace/tmp/images/group-chat-card-bg.png",
+    "width": 1440,
+    "height": 2560,
+    "ratio": "9:16"
+  },
+  "baseColor": {
+    "r": 38,
+    "g": 100,
+    "b": 75,
+    "hex": "#26644b",
+    "from": "get_image_main_color.MainColor"
+  },
+  "baseColorOriginal": null,
+  "colorSafeguard": {
+    "maxLightness": 30.0,
+    "originalLightness": 27.06,
+    "appliedLightness": 27.06,
+    "clamped": false
+  },
+  "styleColor": null,
+  "mainLightness": null,
+  "layout": {
+    "topHeroRatio": 0.31640625,
+    "bottomGradientRatio": 0.68359375,
+    "imageWidth": 1440,
+    "imageHeight": 810,
+    "heroEndRatio": 0.3164,
+    "gradientZoneStart": 0.1364,
+    "featherRatio": 0.18,
+    "gradientOverlayY": 0,
+    "gradientOverlayHeight": 2560,
+    "gradientScope": "full-canvas",
+    "gradientRemap": "canonical 汽水 stops → canvas [gradientZoneStart, 100%] + bottom feather"
+  },
+  "gradient": {
+    "type": "linear",
+    "direction": "Y 0% → 100%",
+    "canonicalStops": [
+      {
+        "position": "0%",
+        "opacity": "0%"
+      },
+      {
+        "position": "12%",
+        "opacity": "0%"
+      },
+      {
+        "position": "24%",
+        "opacity": "75%"
+      },
+      {
+        "position": "36%",
+        "opacity": "100%"
+      },
+      {
+        "position": "100%",
+        "opacity": "100%"
+      }
+    ],
+    "canvasStops": [
+      {
+        "position": "14%",
+        "opacity": "0%"
+      },
+      {
+        "position": "14%",
+        "opacity": "0%"
+      },
+      {
+        "position": "41%",
+        "opacity": "82%"
+      },
+      {
+        "position": "50%",
+        "opacity": "100%"
+      },
+      {
+        "position": "100%",
+        "opacity": "100%"
+      }
+    ]
+  },
+  "topScrim": {
+    "color": "#000000",
+    "direction": "top-to-bottom",
+    "outputHeight": 108,
+    "startOpacity": "25%",
+    "endOpacity": "0%"
+  }
+}

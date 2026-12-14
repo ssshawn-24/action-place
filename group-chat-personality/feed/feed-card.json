@@ -1,0 +1,25 @@
+{
+  "AppID": "tt4cf03a4dd28111e301",
+  "CardAppID": "ttacfada47328bf1eb22",
+  "PlanName": "群聊人格测评 - 八种人格投放计划",
+  "TemplateType": 5,
+  "TemplateStyleType": 6,
+  "DataFetchMode": "dynamic",
+  "CardBackgroundUrl": "https://lf-aihub.douyinpic.com/obj/developer/card_7719026469897030454_ext/5143e8bf4839.png",
+  "BgMusicUrl": "https://lf-aihub.douyinvod.com/obj/developer/card_7719026469897030454_ext/c6cf10934a20.mp3",
+  "BgmConfig": {
+    "auto_play": true,
+    "landing_behavior": "pause",
+    "bgm_ducking_volume": 0.2
+  },
+  "Button": "查看解析",
+  "RecommendReasonPrefix": "测测你的",
+  "RecommendReasonSuffix": "群聊人格",
+  "PrimaryColor": "#022a29",
+  "ContentInfoList": [
+    {
+      "PageIndex": "pages/index/index",
+      "PageURL": "https://m.zjbyte.net/share/douyin/?token=QjVCOEU1Q0IzQ0VCNzZqdmZycm9h&share_channel=copy"
+    }
+  ]
+}

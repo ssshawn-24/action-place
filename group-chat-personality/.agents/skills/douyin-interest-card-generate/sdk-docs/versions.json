@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "environment": "prod",
+  "packages": {
+    "@open-dy/vibecoding-sdk-taro": {
+      "dependencyKey": "@open-dy/vibecoding-sdk-taro",
+      "packageName": "@open-dy/vibecoding-sdk-taro",
+      "version": "0.1.27",
+      "templateSpecifier": "^0.1.27",
+      "sourceVersion": "0.1.27",
+      "sourceDigest": "sha256-8a1a71007227204a1914c258a19151b1e0314d85dcbb1de087ff6a09991b0b0c",
+      "verification": "packed-code",
+      "index": "taro/llms.txt"
+    },
+    "@open-dy/vibecoding-sdk-opencard": {
+      "dependencyKey": "@open-dy/vibecoding-sdk-opencard",
+      "packageName": "@open-dy/vibecoding-sdk-opencard",
+      "version": "0.1.29",
+      "templateSpecifier": "^0.1.29",
+      "sourceVersion": "0.1.29",
+      "sourceDigest": "sha256-791644806a1d8c4162f063b751252700b5b7d688e2ab0ead35dc5c17c8932ed0",
+      "verification": "packed-code",
+      "index": "opencard/llms.txt"
+    },
+    "@open-dy/lucide-taro": {
+      "dependencyKey": "@open-dy/lucide-taro",
+      "packageName": "@open-dy/lucide-taro",
+      "version": "0.1.18",
+      "templateSpecifier": "^0.1.18",
+      "sourceVersion": "0.1.18",
+      "sourceDigest": "sha256-85850286eb8eef756b54be16148eef1bd84aed4873a5c251183e0a0dd95362df",
+      "verification": "packed-code",
+      "index": "taro/sdk-api/libraries/lucide-taro.md"
+    }
+  },
+  "documentationDigest": "sha256-e343475966b0abc2bc2a2255e27bc8599495ff69fabde959cb54d16e5b015885"
+}

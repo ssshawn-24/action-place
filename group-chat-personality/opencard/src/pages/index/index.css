@@ -1,0 +1,378 @@
+/* 模板壳层：保留 .widget-root / .widget-body / FMP 的同级关系 */
+.widget-root {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 3.2vh 4.3vw;
+  background: var(--widget-bg);
+  border: 1px solid var(--widget-border);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.widget-header,
+.widget-footer {
+  display: flex;
+  flex-grow: 0;
+  flex-shrink: 0;
+  flex-basis: auto;
+  flex-direction: column;
+  width: 100%;
+}
+
+.widget-body {
+  box-sizing: border-box;
+  display: flex;
+  flex-grow: 1;
+  flex-shrink: 1;
+  flex-basis: 0;
+  flex-direction: column;
+  width: 100%;
+  min-height: 0;
+}
+
+/* ============ 业务：群聊人格测评 ============ */
+
+.ggc-body {
+  justify-content: flex-start;
+}
+
+.ggc-stage {
+  display: flex;
+  flex-grow: 1;
+  flex-shrink: 1;
+  flex-basis: 0;
+  flex-direction: column;
+  justify-content: center;
+  width: 100%;
+  min-height: 0;
+  animation: ggcIn 0.2s ease-out both;
+}
+
+/* 进度行 */
+.ggc-progress {
+  display: flex;
+  flex-grow: 0;
+  flex-shrink: 0;
+  flex-basis: auto;
+  flex-direction: row;
+  align-items: center;
+  width: 100%;
+  margin-bottom: 2.2vh;
+}
+
+.ggc-progress-title {
+  flex-grow: 0;
+  flex-shrink: 0;
+  flex-basis: auto;
+  color: rgba(255, 255, 255, 0.46);
+  font-size: 10px;
+  line-height: 14px;
+}
+
+.ggc-progress-track {
+  flex-grow: 1;
+  flex-shrink: 1;
+  flex-basis: 0;
+  height: 4px;
+  margin: 0 2.1vw;
+  border-radius: 2px;
+  background-color: rgba(107, 255, 158, 0.14);
+}
+
+.ggc-progress-fill {
+  height: 4px;
+  border-radius: 2px;
+  background-image: linear-gradient(to right, #3fe8a0, #c8ff3d);
+}
+
+.ggc-progress-count {
+  flex-grow: 0;
+  flex-shrink: 0;
+  flex-basis: auto;
+  color: rgba(200, 255, 61, 0.92);
+  font-family: "DIN Alternate", monospace;
+  font-size: 10px;
+  line-height: 14px;
+}
+
+/* 题干 */
+.ggc-question {
+  flex-grow: 0;
+  flex-shrink: 0;
+  flex-basis: auto;
+  width: 100%;
+  margin-bottom: 2.2vh;
+  color: rgba(255, 255, 255, 0.97);
+  font-size: 17px;
+  line-height: 25px;
+  font-weight: 600;
+  white-space: normal;
+}
+
+/* 选项 */
+.ggc-options {
+  display: flex;
+  flex-grow: 0;
+  flex-shrink: 0;
+  flex-basis: auto;
+  flex-direction: column;
+  gap: 1.4vh;
+  width: 100%;
+}
+
+.ggc-option {
+  display: flex;
+  flex-grow: 0;
+  flex-shrink: 0;
+  flex-basis: auto;
+  flex-direction: row;
+  align-items: center;
+  width: 100%;
+  min-height: 44px;
+  padding: 1.1vh 2.6vw;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 10px;
+  background-color: rgba(255, 255, 255, 0.07);
+  transition: transform 0.12s ease, opacity 0.12s ease;
+}
+
+.ggc-option:active {
+  transform: scale(0.98);
+  opacity: 0.9;
+}
+
+.ggc-option-selected {
+  border-color: rgba(107, 255, 158, 0.8);
+  background-color: rgba(107, 255, 158, 0.18);
+}
+
+.ggc-option-key {
+  flex-grow: 0;
+  flex-shrink: 0;
+  flex-basis: auto;
+  width: 18px;
+  height: 18px;
+  margin-right: 2.1vw;
+  border-radius: 5px;
+  background-color: rgba(107, 255, 158, 0.16);
+  color: #9bf2bb;
+  font-size: 10px;
+  font-weight: 600;
+  line-height: 18px;
+  text-align: center;
+}
+
+.ggc-option-text {
+  flex-grow: 1;
+  flex-shrink: 1;
+  flex-basis: 0;
+  min-width: 0;
+  color: rgba(255, 255, 255, 0.86);
+  font-size: 13px;
+  line-height: 19px;
+  white-space: normal;
+}
+
+/* 结果 */
+.ggc-result {
+  display: flex;
+  flex-grow: 1;
+  flex-shrink: 1;
+  flex-basis: 0;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  width: 100%;
+  min-height: 0;
+}
+
+.ggc-result-eyebrow {
+  flex-grow: 0;
+  flex-shrink: 0;
+  flex-basis: auto;
+  margin-bottom: 1.2vh;
+  color: rgba(107, 255, 158, 0.78);
+  font-size: 10px;
+  line-height: 14px;
+}
+
+.ggc-result-name {
+  flex-grow: 0;
+  flex-shrink: 0;
+  flex-basis: auto;
+  margin-bottom: 1.2vh;
+  color: #f2faf4;
+  font-size: 32px;
+  line-height: 40px;
+  font-weight: 800;
+  animation: ggcIn 0.26s ease-out both;
+}
+
+.ggc-code-pill {
+  display: flex;
+  flex-grow: 0;
+  flex-shrink: 0;
+  flex-basis: auto;
+  flex-direction: row;
+  align-items: center;
+  padding: 3px 8px;
+  margin-bottom: 1.4vh;
+  border-radius: 4px;
+  background-color: #c8ff3d;
+}
+
+.ggc-code-text {
+  color: #0b140e;
+  font-size: 10px;
+  font-weight: 600;
+  line-height: 14px;
+  white-space: nowrap;
+}
+
+.ggc-result-tag {
+  flex-grow: 0;
+  flex-shrink: 0;
+  flex-basis: auto;
+  width: 100%;
+  margin-bottom: 2vh;
+  color: rgba(255, 255, 255, 0.66);
+  font-size: 12px;
+  line-height: 18px;
+  white-space: normal;
+}
+
+.ggc-token {
+  display: flex;
+  flex-grow: 0;
+  flex-shrink: 0;
+  flex-basis: auto;
+  flex-direction: column;
+  width: 100%;
+  margin-bottom: 2vh;
+}
+
+.ggc-token-head {
+  display: flex;
+  flex-grow: 0;
+  flex-shrink: 0;
+  flex-basis: auto;
+  flex-direction: row;
+  align-items: baseline;
+  justify-content: space-between;
+  width: 100%;
+  margin-bottom: 1vh;
+}
+
+.ggc-token-label {
+  flex-grow: 1;
+  flex-shrink: 1;
+  flex-basis: 0;
+  min-width: 0;
+  color: rgba(255, 255, 255, 0.46);
+  font-size: 10px;
+  line-height: 14px;
+}
+
+.ggc-token-value {
+  flex-grow: 0;
+  flex-shrink: 0;
+  flex-basis: auto;
+  color: #6bff9e;
+  font-family: "DIN Alternate", monospace;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 18px;
+}
+
+.ggc-token-track {
+  width: 100%;
+  height: 6px;
+  border-radius: 3px;
+  background-color: rgba(0, 0, 0, 0.42);
+}
+
+.ggc-token-fill {
+  height: 6px;
+  border-radius: 3px;
+  background-image: linear-gradient(to right, #3fe8a0, #c8ff3d);
+  transition: width 0.48s ease-out;
+}
+
+.ggc-result-foot {
+  display: flex;
+  flex-grow: 0;
+  flex-shrink: 0;
+  flex-basis: auto;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.ggc-result-hint {
+  flex-grow: 1;
+  flex-shrink: 1;
+  flex-basis: 0;
+  min-width: 0;
+  color: rgba(255, 255, 255, 0.38);
+  font-size: 10px;
+  line-height: 14px;
+}
+
+.ggc-retry {
+  display: flex;
+  flex-grow: 0;
+  flex-shrink: 0;
+  flex-basis: auto;
+  align-items: center;
+  justify-content: center;
+  height: 40px;
+  padding: 0 3.2vw;
+  border: 1px solid rgba(107, 255, 158, 0.36);
+  border-radius: 8px;
+}
+
+.ggc-retry:active {
+  background-color: rgba(107, 255, 158, 0.14);
+}
+
+.ggc-retry-text {
+  color: #9bf2bb;
+  font-size: 11px;
+  line-height: 16px;
+  white-space: nowrap;
+}
+
+/* 状态 */
+.ggc-state {
+  display: flex;
+  flex-grow: 1;
+  flex-shrink: 1;
+  flex-basis: 0;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 0;
+}
+
+.ggc-state-text {
+  color: rgba(255, 255, 255, 0.62);
+  font-size: 13px;
+  line-height: 19px;
+}
+
+@keyframes ggcIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
